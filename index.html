@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101c2d"><title>MedQuest Pro — Medical Learning & CBT</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">M<span>+</span></div><div><b>MedQuest <em>Pro</em></b><small>MEDICAL LEARNING SYSTEM</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <nav id="nav">
+      <button class="nav-item active" data-view="dashboard"><i>◫</i> Dashboard</button>
+      <button class="nav-item" data-view="subjects"><i>▤</i> All subjects</button>
+      <button class="nav-item" data-view="practice"><i>◎</i> Practice questions</button>
+      <button class="nav-item" data-view="exam"><i>▣</i> CBT examination</button>
+      <button class="nav-item" data-view="revision"><i>↻</i> Revision centre</button>
+      <button class="nav-item" data-view="analytics"><i>▥</i> Performance</button>
+    </nav>
+    <div class="side-label library-label">QUESTION LIBRARY</div>
+    <nav>
+      <button class="nav-item" data-view="import"><i>⇧</i> Import PDF</button>
+      <button class="nav-item" data-view="bookmarks"><i>☆</i> Bookmarks <span class="nav-count" id="bookmarkCount">0</span></button>
+      <button class="nav-item" data-view="incorrect"><i>↗</i> Incorrect answers</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-profile"><div class="avatar">S</div><div><b>Student workspace</b><small>Local demo profile</small></div><span class="online-dot"></span></div><button class="theme-toggle" id="themeToggle">◐ <span>Switch appearance</span></button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="breadcrumb">Workspace <span>/</span> <b id="pageTitle">Dashboard</b></div><div class="top-actions"><div class="searchbox"><span>⌕</span><input id="globalSearch" placeholder="Search subjects or questions..."></div><button class="icon-btn" title="Notifications">♧</button><div class="top-avatar">S</div></div></header>
+    <div class="content" id="content"></div>
+    <footer>MEDQUEST PRO <span>•</span> Medical learning workspace <span class="footer-right">Prototype build 0.1.0</span></footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="modal"><div class="modal" id="modalBody"></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script><script src="app.js"></script>
+</body></html>
